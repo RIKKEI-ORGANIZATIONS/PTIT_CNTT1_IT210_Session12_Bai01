@@ -1,0 +1,19 @@
+Phần 1 – Phân tích
+spring-boot-starter-web được gọi là một Starter vì nó là một “gói khởi động” đã được Spring Boot đóng gói sẵn nhằm hỗ trợ phát triển ứng dụng Web nhanh hơn.
+Thay vì phải tự khai báo từng thư viện nhỏ lẻ và tự cấu hình thủ công như trước đây, chỉ cần thêm một dependency là Spring Boot sẽ tự động kéo về các thư viện cần thiết và thực hiện auto-configuration.
+Cụ thể, khi sử dụng spring-boot-starter-web, chúng ta không cần phải tự khai báo riêng lẻ các thư viện như:
+Spring MVC
+Spring Core
+Spring Context
+Spring Web
+Jackson (xử lý JSON)
+Embedded Tomcat
+Logging (SLF4J, Logback)
+Validation cơ bản
+Servlet API
+Nhờ đó:
+Giảm rất nhiều thời gian cấu hình
+Hạn chế lỗi xung đột thư viện
+Ứng dụng có thể chạy ngay mà không cần cài Tomcat rời
+Giúp lập trình viên tập trung vào logic nghiệp vụ thay vì cấu hình hệ thống
+Ngoài ra, Spring Boot còn hỗ trợ Embedded Tomcat, nghĩa là server Tomcat đã được tích hợp sẵn bên trong ứng dụng. Khi chạy file main có @SpringBootApplication, ứng dụng web sẽ tự khởi động như một chương trình Java bình thường mà không cần deploy WAR lên server thủ công như mô hình cũ.
